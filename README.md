@@ -1,4 +1,5 @@
 # Namaz Vakti Pro (Beta)
+# Without Aİ
 
 ## İndirme Linki
 ---
