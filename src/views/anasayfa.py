@@ -2,6 +2,7 @@ from customtkinter import CTkFrame, CTkLabel, CTkButton
 from src.views.bildirim import Bildirim
 from src.views.widgets import Widgets
 from src.core.config import namazVaktiProConfig, configDegistir
+from src.utils.color import set_color
 import time
 
 class AnaSayfa(CTkFrame,Widgets):
@@ -24,7 +25,7 @@ class AnaSayfa(CTkFrame,Widgets):
     def icerik(self):
         
         tarihFrame = self.frameGFX()
-        tarihFrame.grid(row=0, column=0, sticky="we",padx=(0,2),pady=(0,10))
+        tarihFrame.grid(row=0, column=0, sticky="we",padx=(0,2),pady=(10,10))
         tarihFrame.columnconfigure(0, weight=1)
         
         mevcutTarihText = self.labelGFX(tarihFrame, "Tarih",font=2)
@@ -35,7 +36,7 @@ class AnaSayfa(CTkFrame,Widgets):
 
 
         saatFrame = self.frameGFX()
-        saatFrame.grid(row=0, column=1, sticky="we",padx=(2,0),pady=(0,10))
+        saatFrame.grid(row=0, column=1, sticky="we",padx=(2,0),pady=(10,10))
         saatFrame.columnconfigure(0, weight=1)
 
         saatText = self.labelGFX(saatFrame, "Saat",font=2)
@@ -67,7 +68,7 @@ class AnaSayfa(CTkFrame,Widgets):
         self.kalanVakit.grid(row=0, column=2,sticky="w",padx=(0,10), pady=5)
         
         vakitFrame =self.frameGFX()
-        vakitFrame.grid(row=2, column=0,columnspan=2, sticky="we",pady=(5,10))
+        vakitFrame.grid(row=2, column=0,columnspan=2, sticky="we",pady=(10,10))
         
         vakitFrame.grid_columnconfigure([0,1],weight=1)
         
@@ -84,7 +85,7 @@ class AnaSayfa(CTkFrame,Widgets):
             vakitAdı.grid(row=index+1, column=1, sticky="w", padx=10, pady=5)
             
             if i == self.namaz.mevcutVakit()["vakit"]:
-                vakitAdi.configure(fg_color="#29166B")
+                vakitAdi.configure(fg_color=set_color("label_hover_color"))
             
             self.vakit_labels[i] = vakitAdi
             

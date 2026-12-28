@@ -10,7 +10,6 @@ config = {
     "bildirim":True,
 }
 
-
 def namazVaktiProConfig():
     
     if not os.path.exists(config_path):configDegistir()

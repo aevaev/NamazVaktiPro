@@ -11,12 +11,13 @@ from src.views.ayarlar import Ayarlar
 from src.api.namaz_api import NamazVaktiAPI
 from src.utils.time_utils import Zaman
 
+from src.utils.color import set_color
 
 class App(CTk):
     def __init__(self):
         super().__init__()
-        self.withdraw()
-        
+        # self.withdraw() # sekme kapalı arka planda açık
+
         ww = self.winfo_screenwidth() // 5
         wh = self.winfo_screenheight() // 2
         
@@ -25,7 +26,7 @@ class App(CTk):
 
         self.geometry(f"{ww}x{wh}")
         self.resizable(False, False)
-        self.configure(fg_color="#1a0f3f")
+        self.configure(fg_color=set_color("background_color"))
 
         self.rowconfigure(0, weight=1)
         self.columnconfigure(0, weight=1)
@@ -33,7 +34,7 @@ class App(CTk):
         self.namaz = NamazVaktiAPI()
         self.zaman = Zaman()
 
-        # self.pencereAc()
+        self.pencereAc()
 
         self.tray_icon = None
         self.protocol("WM_DELETE_WINDOW", self.gizle_tray)

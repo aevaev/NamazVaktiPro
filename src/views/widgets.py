@@ -1,8 +1,10 @@
 from customtkinter import CTk as ctk
 from customtkinter import CTkFrame, CTkLabel, CTkButton
 
+from src.utils.color import set_color
+
 class Widgets:
-    def frameGFX(self,bg="#2A2442",fg="#140644"):
+    def frameGFX(self,bg=set_color("label_corner_color"),fg=set_color("label_color")):
 
         return CTkFrame(
             self,
@@ -12,7 +14,7 @@ class Widgets:
             corner_radius=15
         )
     
-    def labelGFX(self,frame,text,text_color="white",font=1):
+    def labelGFX(self,frame,text,text_color=1,font=1):
         if font == 1:
             font = ("Segoe UI", 15, "bold")
         elif font == 2:
@@ -21,9 +23,9 @@ class Widgets:
             font = ("Arial", 30)
             
         if text_color == 1:
-            text_color = "#1C1C5E"
+            text_color = set_color("text_color")
         elif text_color == 2:
-            text_color = "#00f0ff"
+            text_color = set_color("text_color2")
             
         
         return CTkLabel(
