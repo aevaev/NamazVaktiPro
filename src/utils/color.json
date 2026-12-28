@@ -4,5 +4,7 @@
   "label_hover_color":"#353542",
   "label_corner_color":"#2B2835",
   "text_color":"#fffefd",
-  "text_color2":"#9CA3AF"
+  "text_color2":"#9CA3AF",
+  "buton_color":"#3B3A4D",
+  "buton_hover_color":"#4A4960"
 }

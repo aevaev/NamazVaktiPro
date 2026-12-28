@@ -1,0 +1,7 @@
+beautifulsoup4==4.15.0
+customtkinter==6.0.0
+fake-useragent==2.2.0
+pillow==13.0.0
+pyinstaller==6.22.3
+pystray==0.19.5
+requests==2.34.2

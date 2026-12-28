@@ -1,4 +1,4 @@
-from customtkinter import CTkFrame, CTkLabel, CTkButton
+from customtkinter import CTkFrame, CTkLabel
 from src.views.bildirim import Bildirim
 from src.views.widgets import Widgets
 from src.core.config import namazVaktiProConfig, configDegistir
@@ -73,9 +73,9 @@ class AnaSayfa(CTkFrame,Widgets):
         vakitFrame.grid_columnconfigure([0,1],weight=1)
         
         vakitText = self.labelGFX(vakitFrame, "Vakitler",font=2)
-        vakitText.grid(row=0, column=0,columnspan=2, padx=5, pady=5)
+        vakitText.grid(row=0, column=0,columnspan=2, padx=5, pady=2)
         
-        for index,i in enumerate(self.namazvakti,3):
+        for index, i in enumerate(self.namazvakti,3):
 
             vakitAdi = self.frameGFX()
             vakitAdi.grid(row=index+1, column=0,columnspan=2, sticky="we", padx=5, pady=10)
@@ -92,24 +92,16 @@ class AnaSayfa(CTkFrame,Widgets):
             vakitSaat = self.labelGFX(vakitAdi, self.namazvakti[i], 2, font=2)
             vakitSaat.grid(row=index+1, column=2, sticky="e", padx=10, pady=5)
         
-        # self.bildirim = self.frameGFX()
-        # self.bildirim.grid(row=10,column=0,columnspan=2)
-        
-        # self.bildirimButon = CTkButton(
-        #     self.bildirim,
-        #     text="Test Bildirimi",
-        #     command=lambda:Bildirim(
-        #         self,
-        #         {
-        #             "vakitSaat":self.namaz.mevcutVakit()["kalanSure"],
-        #             "saat":self.zaman.saat(False),
-        #             "vakit":self.namaz.mevcutVakit().get("vakit"),
-        #             "sonrakiVakit":self.namazvakti[self.vakitAdi]
-        #         }
-        #     )
-        # )
+        # Ayarlar butonu
+        ayarlarFrame = self.frameGFX(fg="transparent")
+        ayarlarFrame.grid(row=10, column=0, columnspan=2)
 
-        # self.bildirimButon.grid(row=0,column=0)
+        self.ayarlarButon = self.buttonGFX(
+            ayarlarFrame,
+            text="⚙",
+            command=self.ayarlarAc
+        )
+        self.ayarlarButon.grid(row=0, column=0, pady=(0,15))
         
     def saatiGuncelle(self,text):
         self.saatGoster.configure(text=text)
@@ -135,8 +127,8 @@ class AnaSayfa(CTkFrame,Widgets):
             self.vakit_labels[self.namaz.mevcutVakit().get("vakit")].configure(fg_color="transparent")
             self.vakit_labels[self.vakitAdi].configure(fg_color="#29166B")
 
-        if self.kalanSure == "2:00:00" or self.kalanSure == "1:00:00" or self.kalanSure == "0:30:00" or self.kalanSure == "0:15:00" or self.kalanSure == "0:00:01":
-            sureJson = {#örnek
+        if self.kalanSure in ["2:00:00", "1:00:00", "0:30:00", "0:15:00", "0:00:01"]:
+            sureJson = {
                 "vakitSaat":"1 Saat",
                 "saat":"13.00",
                 "vakit":"Öğle",
@@ -148,6 +140,7 @@ class AnaSayfa(CTkFrame,Widgets):
                     configDegistir(bildirim=True)
                 else:
                     return
+
             # if self.namaz.mevcutVakit().get("vakit") == "Sabah" and self.kalanSure != "0:00:01":return
             
             if "2:" in self.kalanSure:
@@ -170,3 +163,6 @@ class AnaSayfa(CTkFrame,Widgets):
                 self,
                 sureJson
             )
+    
+    def ayarlarAc(self):
+        self.master.ayarlarAc()

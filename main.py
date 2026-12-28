@@ -4,7 +4,6 @@ import sys
 from src.app import App
 
 # Bismillahirrahmanirrahim
-# OOP,src layout customtkinter denemesi
 
 def otomatk_baslat_ayarla():
     if os.name != "nt":return

@@ -16,7 +16,7 @@ from src.utils.color import set_color
 class App(CTk):
     def __init__(self):
         super().__init__()
-        # self.withdraw() # sekme kapalı arka planda açık
+        self.withdraw() # sekme kapalı arka planda açık
 
         ww = self.winfo_screenwidth() // 5
         wh = self.winfo_screenheight() // 2
@@ -34,7 +34,7 @@ class App(CTk):
         self.namaz = NamazVaktiAPI()
         self.zaman = Zaman()
 
-        self.pencereAc()
+        # self.pencereAc()
 
         self.tray_icon = None
         self.protocol("WM_DELETE_WINDOW", self.gizle_tray)
@@ -74,6 +74,11 @@ class App(CTk):
     def ayarlarAc(self):
         self.ayarlar = Ayarlar(self)
         self.ayarlar.grid(row=0, column=0, sticky="nsew")
+        self.anasayfa.grid_remove()
+        
+    def ayarlar_gizle(self):
+        self.ayarlar.grid_remove()
+        self.anasayfa.grid(row=0, column=0, sticky="nsew")
         
     def pencereKapat(self):
         if self.tray_icon:

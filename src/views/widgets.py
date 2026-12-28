@@ -1,5 +1,5 @@
 from customtkinter import CTk as ctk
-from customtkinter import CTkFrame, CTkLabel, CTkButton
+from customtkinter import CTkFrame, CTkLabel, CTkButton, CTkOptionMenu, CTkSwitch
 
 from src.utils.color import set_color
 
@@ -43,12 +43,42 @@ class Widgets:
         return CTkButton(
             frame,
             text=text,
-            fg_color="#3000F1",
+            fg_color=set_color("buton_color"),
+            hover_color=set_color("buton_hover_color"),
             corner_radius=15,
             font=('Bahnschrift SemiBold Condensed', 25),
             command=command
         )
     
+    def optionMenuGFX(self, frame, values, variable, command=None):
+        if frame == None:frame = self
+
+        return CTkOptionMenu(
+            frame,
+            values=values,
+            variable=variable,
+            command=command,
+            fg_color=set_color("buton_color"),
+            button_color=set_color("buton_color"),
+            button_hover_color=set_color("buton_hover_color"),
+            dropdown_fg_color=set_color("label_color"),
+            dropdown_hover_color=set_color("label_hover_color")
+        )
+
+    def switchGFX(self, frame=None, text="", variable=None, command=None):
+        if frame == None:frame = self
+
+        return CTkSwitch(
+            frame,
+            text=text,
+            variable=variable,
+            command=command,
+            text_color=set_color("text_color"),
+            progress_color=set_color("buton_color"),
+            button_color=set_color("buton_color"),
+            button_hover_color=set_color("buton_hover_color")
+        )
+
     def hr(self,master=None):
         if master == None:master = self
 

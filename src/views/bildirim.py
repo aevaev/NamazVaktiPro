@@ -3,6 +3,7 @@ from customtkinter import CTkToplevel, CTkFrame
 from src.views.widgets import Widgets
 from src.core.config import configDegistir
 from src.api.namaz_api import NamazVaktiAPI
+from src.utils.color import set_color
 import random
 
 class Bildirim(CTkToplevel,Widgets):
@@ -15,7 +16,7 @@ class Bildirim(CTkToplevel,Widgets):
         
         self.attributes("-fullscreen", True)
         self.attributes("-topmost", True)
-        self.configure(fg_color="#29166B")
+        self.configure(fg_color=set_color("background_color"))
 
         self.grid_rowconfigure((0,1,2,3,4), weight=1)
         self.grid_columnconfigure((0,1,2,3), weight=1)
