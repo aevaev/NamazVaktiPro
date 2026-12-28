@@ -18,4 +18,4 @@
 
 ## Görüntü
 
-<img width="381" height="567" alt="image" src="https://github.com/user-attachments/assets/fc32414c-3a05-4dab-a228-86798e45c48a"/>
+<img width="382" height="568" alt="image" src="https://github.com/user-attachments/assets/b289f4eb-094d-4a9d-a861-83578e7211e6" />
