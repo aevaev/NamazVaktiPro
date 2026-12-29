@@ -16,6 +16,9 @@ Diyanet verileriyle namaz vakitlerini gösteren, vakit yaklaşınca tam ekran ha
 - **Ayet / hadis:** Hatırlatmadaki düğmelerden sonra Diyanet Haber'den alınan bir metin gösterilir
 - **Sistem tepsisi:** Pencere kapatıldığında uygulama arka planda çalışmaya devam eder
 
+## İndir
+
+[Yükle](https://github.com/aevaev/NamazVaktiPro/releases/tag/uygulama)
 
 ## 🛠️ Çalıştırma
 
