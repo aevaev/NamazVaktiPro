@@ -62,4 +62,4 @@ NamazVaktiPro/
 
 Uygulama beta aşamasındadır. Vakitler Diyanet'in web sayfasından okunduğu için sitedeki bir değişiklik uygulamayı etkileyebilir.
 
-**![Görüntülenme](https://visitorbadge.io)**
+![Görüntülenme](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Faevaev%2FNamazVaktiPro&label=G%C3%B6r%C3%BCnt%C3%BClenme&countColor=%23263759)
