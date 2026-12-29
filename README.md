@@ -6,6 +6,9 @@ Diyanet verileriyle namaz vakitlerini gösteren, vakit yaklaşınca tam ekran ha
   <img width="382" alt="Namaz Vakti Pro ana ekranı" src="https://github.com/user-attachments/assets/b289f4eb-094d-4a9d-a861-83578e7211e6" />
 </p>
 
+<img width="1914" height="1073" alt="image" src="https://github.com/user-attachments/assets/15a47f26-a842-4c18-87eb-d10ae79c7a45" />
+
+
 ## ✨ Özellikler
 
 - **Günlük vakitler:** İmsak, Sabah (güneş), Öğle, İkindi, Akşam ve Yatsı
