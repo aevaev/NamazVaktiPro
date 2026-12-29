@@ -18,7 +18,7 @@ Diyanet verileriyle namaz vakitlerini gösteren, vakit yaklaşınca tam ekran ha
 
 ## İndir
 
-[Yükle](https://github.com/aevaev/NamazVaktiPro/releases/tag/uygulama)
+[Yükle](https://github.com/aevaev/NamazVaktiPro/releases/download/uygulama/Namaz.Vakti.Pro.exe)
 
 ## 🛠️ Çalıştırma
 
